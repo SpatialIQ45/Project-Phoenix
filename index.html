@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Phoenix</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="home-screen">
+        <div class="container">
+
+            <h1 class="title">PROJECT PHOENIX</h1>
+
+            <p class="quote">
+                Become the person you promised yourself you'd become.
+            </p>
+
+            <hr>
+
+            <h2>Today's Mission</h2>
+
+            <div class="card workout" onclick="showWorkoutScreen()">
+                🏋 Workout
+            </div>
+
+            <div class="card nutrition">
+                🍗 Nutrition
+            </div>
+
+            <div class="card water">
+                💧 Water
+            </div>
+
+            <div class="card bricks">
+                🧱 Bricks Today
+            </div>
+
+        </div>
+    </div>
+
+    <div id="workout-screen" class="hidden">
+        <div class="container">
+
+            <button class="back-button" onclick="showHomeScreen()">← Back</button>
+
+            <h1 class="page-title">Today's Workout</h1>
+
+            <p class="quote">Pull Day</p>
+
+            <div class="workout-card">
+                <h3>Warm-Up</h3>
+                <p>10 min treadmill • 3.0 mph • 3.5% incline</p>
+            </div>
+
+            <div class="workout-card">
+                <h3>Lat Pulldown</h3>
+                <p>3 × 10 • 100 lbs</p>
+            </div>
+
+            <div class="workout-card">
+                <h3>Seated Cable Row</h3>
+                <p>3 × 10 • 85 lbs</p>
+            </div>
+
+            <div class="workout-card">
+                <h3>Rear Delt Fly</h3>
+                <p>3 × 12 • 60 lbs</p>
+            </div>
+
+            <div class="workout-card">
+                <h3>Bicep Curl</h3>
+                <p>3 × 10 • 50 lbs</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

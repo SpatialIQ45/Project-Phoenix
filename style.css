@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    background: #121212;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.title {
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.quote {
+    text-align: center;
+    color: #c7c7c7;
+    margin-bottom: 30px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #333;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #1f1f1f;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+
+    cursor: pointer;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease,
+        background .25s ease;
+}
+
+.workout:hover{
+border-color:#f07a0c;
+}
+
+.nutrition:hover{
+border-color:#4CAF50;
+}
+
+.water:hover{
+border-color:#4FC3F7;
+}
+
+.bricks:hover{
+border-color:#FFC107;
+}
+
+    box-shadow:
+        0 0 15px rgba(255,140,0,.4),
+        0 8px 25px rgba(0,0,0,.5);
+
+    background:#272727;
+}
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+.back-button {
+    background: transparent;
+    color: white;
+    border: 2px solid #444;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.back-button:hover {
+    border-color: #ff3300;
+    color: #ff3300;
+}
+
+.page-title {
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.workout-card {
+    background: #1f1f1f;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+.hidden {
+    display: none;
+}
